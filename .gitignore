@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+env/
+.venv/
+data/
+results/
+logs/
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
